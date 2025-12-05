@@ -1,0 +1,22 @@
+2025-12-05 00:11:57,211 - iris_svm - INFO - Logging initialized. Log file: /media/isaac/4TB/projects/AI/E22/output/logs/iris_svm_20251205_001157.log
+2025-12-05 00:11:57,211 - iris_svm - INFO - ======================================================================
+2025-12-05 00:11:57,211 - iris_svm - INFO - Starting Iris SVM Classification Project
+2025-12-05 00:11:57,211 - iris_svm - INFO - ======================================================================
+2025-12-05 00:11:57,211 - iris_svm - INFO - Step 1: Loading Iris dataset
+2025-12-05 00:11:57,211 - src.iris_svm.data.loader - INFO - Loading Iris dataset
+2025-12-05 00:11:57,212 - src.iris_svm.data.loader - INFO - Dataset loaded: 150 samples, 4 features, 3 classes
+2025-12-05 00:11:57,212 - src.iris_svm.data.loader - DEBUG - Feature names: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+2025-12-05 00:11:57,212 - src.iris_svm.data.loader - DEBUG - Target names: ['setosa', 'versicolor', 'virginica']
+2025-12-05 00:11:57,212 - iris_svm - INFO - Step 2: Preprocessing data
+2025-12-05 00:11:57,212 - src.iris_svm.data.preprocessor - INFO - Preprocessing data: test_size=0.3, random_state=42
+2025-12-05 00:11:57,212 - src.iris_svm.data.preprocessor - INFO - Train set: 105 samples
+2025-12-05 00:11:57,213 - src.iris_svm.data.preprocessor - INFO - Test set: 45 samples
+2025-12-05 00:11:57,213 - src.iris_svm.data.preprocessor - INFO - Features scaled using StandardScaler
+2025-12-05 00:11:57,213 - iris_svm - INFO - Step 3: Training sklearn SVM (OvO)
+2025-12-05 00:11:57,213 - src.iris_svm.models.ovo_strategy - INFO - Initialized OvO with SklearnSVM
+2025-12-05 00:11:57,213 - src.iris_svm.models.ovo_strategy - INFO - Training 3 binary classifiers for classes: [0 1 2]
+2025-12-05 00:11:57,213 - src.iris_svm.models.ovo_strategy - DEBUG - Training 0 vs 1
+2025-12-05 00:11:57,213 - src.iris_svm.models.ovo_strategy - DEBUG - Binary dataset: 70 samples, class 0: 35, class 1: 35
+2025-12-05 00:11:57,213 - src.iris_svm.models.ovo_strategy - DEBUG - After relabeling: +1: 0, -1: 70, unique: [-1]
+2025-12-05 00:11:57,213 - src.iris_svm.models.sklearn_svm - INFO - Initialized SklearnSVM: kernel=linear, C=1.0
+2025-12-05 00:11:57,213 - src.iris_svm.models.sklearn_svm - DEBUG - Training on 70 samples

@@ -1,0 +1,7 @@
+Metric,Sklearn,Custom,Difference
+accuracy,0.9111,0.9111,+0.0000
+f1_macro,0.9107,0.9107,+0.0000
+f1_micro,0.9111,0.9111,+0.0000
+train_time,0.0028,0.0051,+0.0023
+pred_time,0.0003,0.0000,-0.0002
+memory_mb,0.0491,0.4379,+0.3888
